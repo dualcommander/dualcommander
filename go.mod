@@ -19,8 +19,8 @@ require (
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
 	github.com/ulikunitz/xz v0.5.18
 	github.com/yeka/zip v0.0.0-20231116150916-03d6312748a9
-	golang.org/x/sys v0.50.0
-	golang.org/x/text v0.44.0
+	golang.org/x/sys v0.51.0
+	golang.org/x/text v0.45.0
 )
 
 require (
@@ -64,8 +64,8 @@ require (
 	github.com/zeebo/xxh3 v1.2.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	go4.org v0.0.0-20261028031214-ed6929a230fe // indirect
-	golang.org/x/crypto v0.60.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/crypto/openpgp v0.1.0-deprecated // indirect
 	golang.org/x/image v0.48.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 )
